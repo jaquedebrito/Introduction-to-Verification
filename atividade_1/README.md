@@ -46,7 +46,7 @@ Introduzir os conceitos fundamentais de testbench em SystemVerilog, incluindo:
 
 ### Arquivos
 
-- `CI_IntroducaoVerificacao_AtividadePratica_01.pdf` - Especificação da atividade
+- `CI_IntroducaoVerificacao_AtividadePratica_01.pdf` - Especificação da atividade *(material do curso, não incluído)*
 - `Explicação` - Notas sobre cada exercício
 - `exercicio_*.png` - Capturas de tela dos resultados
 
@@ -111,7 +111,7 @@ Introduce fundamental SystemVerilog testbench concepts, including:
 
 ### Files
 
-- `CI_IntroducaoVerificacao_AtividadePratica_01.pdf` - Activity specification
+- `CI_IntroducaoVerificacao_AtividadePratica_01.pdf` - Activity specification *(course material, not included)*
 - `Explicação` - Notes about each exercise
 - `exercicio_*.png` - Screenshots of results
 

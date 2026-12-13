@@ -133,7 +133,18 @@ Cada pasta de atividade contém:
 - Arquivos de design em SystemVerilog (`.sv`)
 - Arquivos de testbench (`_tb.sv`)
 - Documentação explicativa
-- Especificações em PDF
+- Relatórios em PDF (os enunciados das atividades, do curso, não estão incluídos)
 
 Consulte as pastas individuais de atividades para instruções específicas.
 
+---
+
+## 📄 License
+
+My own work in this repository (code, testbenches, scripts, reports and documentation) is licensed under the [MIT License](LICENSE).
+
+**Third-party materials are not included** and belong to their authors:
+- Activity statements and final project description of the *Introdução à Verificação* course (CI Inovador, UFCG): Profs. Joseana Macêdo Fechine Régis de Araújo, Marcos Morais and Elmar Melcher
+- *Simple Arithmetic and Logic Unit Spec V1* (Jaimil Patel)
+
+*Meu próprio trabalho neste repositório está sob a licença MIT. Materiais de terceiros (listados acima) não estão incluídos e pertencem aos seus autores.*

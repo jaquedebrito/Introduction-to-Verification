@@ -75,7 +75,7 @@ Hierarquia UVM:
 ### Arquivos
 
 - `Ativididade_Introdução_Verificação.pdf` - Material didático principal
-- `CI_IntroducaoVerificacao_AtividadePratica_03.pdf` - Especificação da atividade
+- `CI_IntroducaoVerificacao_AtividadePratica_03.pdf` - Especificação da atividade *(material do curso, não incluído)*
 
 ### Tópicos Abordados
 
@@ -178,7 +178,7 @@ UVM Hierarchy:
 ### Files
 
 - `Ativididade_Introdução_Verificação.pdf` - Main educational material
-- `CI_IntroducaoVerificacao_AtividadePratica_03.pdf` - Activity specification
+- `CI_IntroducaoVerificacao_AtividadePratica_03.pdf` - Activity specification *(course material, not included)*
 
 ### Topics Covered
 

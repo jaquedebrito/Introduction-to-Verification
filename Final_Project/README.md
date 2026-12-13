@@ -61,8 +61,8 @@ Projeto final do curso de Introdução à Verificação, focado na verificação
 - `createvector.py` - Script Python para gerar vetores de teste
 
 #### Especificações
-- `Simple_Arithmetic_and_Logic_Unit_Spec_V1.pdf` - Especificação detalhada da ULA
-- `CI_IntroducaoVerificacao_ProjetoFinal.pdf` - Descrição do projeto final
+- `Simple_Arithmetic_and_Logic_Unit_Spec_V1.pdf` - Especificação detalhada da ULA *(material externo, não incluído)*
+- `CI_IntroducaoVerificacao_ProjetoFinal.pdf` - Descrição do projeto final *(material do curso, não incluído)*
 - `Projeto_Final_Introducao_Verificacao.pdf` - Documentação completa do projeto
 
 ### Estrutura de Verificação
@@ -219,8 +219,8 @@ Final project for the Introduction to Verification course, focused on complete v
 - `createvector.py` - Python script to generate test vectors
 
 #### Specifications
-- `Simple_Arithmetic_and_Logic_Unit_Spec_V1.pdf` - Detailed ULA specification
-- `CI_IntroducaoVerificacao_ProjetoFinal.pdf` - Final project description
+- `Simple_Arithmetic_and_Logic_Unit_Spec_V1.pdf` - Detailed ULA specification *(external material, not included)*
+- `CI_IntroducaoVerificacao_ProjetoFinal.pdf` - Final project description *(course material, not included)*
 - `Projeto_Final_Introducao_Verificacao.pdf` - Complete project documentation
 
 ### Verification Structure

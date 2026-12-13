@@ -72,3 +72,7 @@ Thumbs.db
 .vscode/
 .idea/
 *.sublime-*
+
+# Third-party materials (not included in this repository)
+CI_IntroducaoVerificacao_*.pdf
+Simple_Arithmetic_and_Logic_Unit_Spec_V1.pdf
